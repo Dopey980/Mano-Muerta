@@ -1,4 +1,12 @@
 # =============================================================================
+# FONDO
+# =============================================================================
+image fondo = Transform(
+    "images/fondo.png",
+    fit="cover"
+)
+
+# =============================================================================
 # CAPÍTULO 1 — "LA HERENCIA"
 # =============================================================================
 
@@ -10,21 +18,21 @@ label capitulo_01:
 
     centered "{size=+10}CAPÍTULO 1{/size}\n{size=+4}La Herencia{/size}"
 
-    # --- ESCENA 1.1 — Velorio / Casa de Tono ---
+    # --- ESCENA 1.1 — Velorio / Casa de Toño ---
     scene black
-    narrador "Casa de Tono. Interior, noche. El velorio terminó hace horas."
+    narrador "Casa de Toño. Interior, noche. El velorio terminó hace horas."
 
     chela "¿Vas a abrirla o la vas a mirar toda la noche?"
 
-    tono "No sé qué hay adentro. No sé si quiero saberlo."
+    toño "No sé qué hay adentro. No sé si quiero saberlo."
 
-    narrador "Tono abre la caja: recortes de periódico, fichas de casino viejas, y una carta sin abrir dirigida a él."
+    narrador "Toño abre la caja: recortes de periódico, fichas de casino viejas, y una carta sin abrir dirigida a él."
 
-    tono "\"Si estás leyendo esto, es porque ya fui a cobrar yo la cuenta que no pude pagar. Perdóname, Tonito. No dejes que la paguen ustedes.\""
+    toño "\"Si estás leyendo esto, es porque ya fui a cobrar yo la cuenta que no pude pagar. Perdóname, Tonito. No dejes que la paguen ustedes.\""
 
     chela "¿Qué cuenta?"
 
-    tono "Nada. Cosas del viejo."
+    toño "Nada. Cosas del viejo."
 
     $ recibir_plata(3000)
     call notif_inventario("Has recibido $3.000 — ahorros familiares + venta de la moto de Don Fausto.")
@@ -33,7 +41,7 @@ label capitulo_01:
     scene black with dissolve
     narrador "Calle. Entrada de \"El Tahúr\". Exterior, noche."
 
-    narrador "Una puerta sin nombre. Un hombre enorme custodia el acceso. Tono muestra la carta del abuelo."
+    narrador "Una puerta sin nombre. Un hombre enorme custodia el acceso. Toño muestra la carta del abuelo."
 
     guardia "Reyes. Te estaban esperando."
 
@@ -42,12 +50,12 @@ label capitulo_01:
     call entrar_casino
 
     # --- ESCENA 1.3 — Salón principal ---
-    scene black
+    scene fondo
     narrador "Salón principal de \"El Tahúr\"."
 
     mauro "Así que tú eres el nieto. Te pareces a él cuando tenía tu edad. Lástima que no heredaste su suerte."
 
-    tono "Heredé su deuda, eso seguro."
+    toño "Heredé su deuda, eso seguro."
 
     mauro "Ochenta mil. Vera no perdona ni un peso. Pero tampoco mata a quien juega limpio. Eso ya es algo."
 
@@ -56,8 +64,8 @@ label capitulo_01:
     mauro "Esa es la dueña. No la mires mucho. No le gusta que la miren mucho."
 
     # --- ESCENA 1.4 — Primera mesa: Blackjack ---
-    scene black with dissolve
-    narrador "Tono se sienta en la mesa de blackjack."
+    scene fondo with dissolve
+    narrador "Toño se sienta en la mesa de blackjack."
 
     mauro "Reglas de la casa: el dealer planta en 17. Doble solo en las primeras dos cartas. Y aquí no se hacen preguntas sobre de dónde sale el dinero de nadie."
 
@@ -87,12 +95,12 @@ label capitulo_01:
     if qte1_exito:
         $ ganancia = apuesta_actual
         $ agregar_fichas(ganancia)
-        narrador "Tono gana la mano. Recupera el doble de fichas apostadas."
+        narrador "Toño gana la mano. Recupera el doble de fichas apostadas."
         mauro "Bien jugado, Reyes."
         narrador "Vera, desde el fondo, por primera vez sonríe apenas."
     else:
         $ quitar_fichas(apuesta_actual)
-        narrador "Tono se pasa de 21. Pierde todas las fichas apostadas en esa mano."
+        narrador "Toño se pasa de 21. Pierde todas las fichas apostadas en esa mano."
         mauro "Tranquilo. La primera siempre escuece más de la cuenta."
 
     # --- ESCENA 1.5 — Cierre del Capítulo 1 ---
@@ -102,7 +110,7 @@ label capitulo_01:
 
     vera "Tienes cuatro semanas. Una noche por semana, en esta mesa. Lo que no recuperes jugando, lo recuperamos de otra forma."
 
-    tono "¿Y si gano todo antes?"
+    toño "¿Y si gano todo antes?"
 
     vera "Entonces serías el primer Reyes en hacerlo."
 

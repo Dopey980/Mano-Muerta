@@ -1,4 +1,12 @@
 # =============================================================================
+# FONDO
+# =============================================================================
+image fondo = Transform(
+    "images/fondo.png",
+    fit="cover"
+)
+
+# =============================================================================
 # CAPÍTULO 3 — "SANGRE EN LA MESA"
 # =============================================================================
 
@@ -9,13 +17,13 @@ label capitulo_03:
 
     centered "{size=+10}CAPÍTULO 3{/size}\n{size=+4}Sangre en la Mesa{/size}"
 
-    # --- ESCENA 3.1 — Casa de Tono (noche) ---
+    # --- ESCENA 3.1 — Casa de Toño (noche) ---
     scene black
-    narrador "Casa de Tono. Noche, antes de ir al casino."
+    narrador "Casa de Toño. Noche, antes de ir al casino."
 
     chela "¿Ochenta mil dólares? ¿Y pensabas resolver esto solo, jugando, como si fuera un videojuego?"
 
-    tono "Es la única manera de que esto no caiga sobre ti."
+    toño "Es la única manera de que esto no caiga sobre ti."
 
     chela "No quiero que caiga sobre nadie. Ni sobre ti tampoco."
 
@@ -37,9 +45,9 @@ label capitulo_03:
         $ agregar_fichas(80)
 
     # --- ESCENA 3.3 — La verdad sobre Don Fausto ---
-    scene black with dissolve
+    scene fondo with dissolve
 
-    tono "Mauro me dijo que hubo un socio. Alguien que se llevó la mitad y dejó a mi abuelo con toda la deuda."
+    toño "Mauro me dijo que hubo un socio. Alguien que se llevó la mitad y dejó a mi abuelo con toda la deuda."
 
     narrador "Vera deja de girar la ruleta por un segundo. Es la primera vez que pierde la compostura, apenas."
 
@@ -51,15 +59,15 @@ label capitulo_03:
         "¿Cómo respondes?"
 
         "Aceptar de inmediato":
-            tono "Trato."
+            toño "Trato."
 
         "Exigir más detalles ahora":
-            tono "Quiero saber más. Ahora."
+            toño "Quiero saber más. Ahora."
             vera "La paciencia también es una apuesta, Antonio. Trato, o te vas."
-            tono "Trato."
+            toño "Trato."
 
     # --- ESCENA 3.4 — La ronda decisiva de ruleta ---
-    scene black with dissolve
+    scene fondo with dissolve
 
     vera "Pon todas tus fichas en una sola tirada. Si ganas, te cuento toda la verdad y reduzco tu deuda. Si pierdes... bueno."
 
@@ -83,7 +91,7 @@ label capitulo_03:
         $ fichas_dobladas = fichas
         $ agregar_fichas(fichas_dobladas)
         $ modificar_deuda(-15000)
-        narrador "Tono gana. Sus fichas se duplican y la deuda baja considerablemente."
+        narrador "Toño gana. Sus fichas se duplican y la deuda baja considerablemente."
 
         vera "Joaquín era el cerebro. Tu abuelo, el rostro. Juntos montaron un negocio que no era solo un casino. Cuando Joaquín desapareció, Fausto se quedó con todo el peso."
 
@@ -91,7 +99,7 @@ label capitulo_03:
     else:
         $ quitar_fichas(fichas)
         $ modificar_deuda(3000)
-        narrador "Tono pierde todas las fichas de la jugada."
+        narrador "Toño pierde todas las fichas de la jugada."
 
         vera "Joaquín se fue. Tu abuelo se quedó. Eso es todo lo que te mereces por ahora."
 

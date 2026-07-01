@@ -1,4 +1,12 @@
 # =============================================================================
+# FONDO
+# =============================================================================
+image fondo = Transform(
+    "images/fondo.png",
+    fit="cover"
+)
+
+# =============================================================================
 # CAPÍTULO 2 — "LAS REGLAS DE LA CASA"
 # =============================================================================
 
@@ -9,17 +17,17 @@ label capitulo_02:
 
     centered "{size=+10}CAPÍTULO 2{/size}\n{size=+4}Las Reglas de la Casa{/size}"
 
-    # --- ESCENA 2.1 — Casa de Tono (día) ---
+    # --- ESCENA 2.1 — Casa de Toño (día) ---
     scene black
-    narrador "Casa de Tono. Día."
+    narrador "Casa de Toño. Día."
 
-    narrador "Tono revisa las cosas viejas de su abuelo. Encuentra una fotografía: Don Fausto joven, junto a una Vera también joven, y un tercer hombre cuyo rostro está rayado con tinta."
+    narrador "Toño revisa las cosas viejas de su abuelo. Encuentra una fotografía: Don Fausto joven, junto a una Vera también joven, y un tercer hombre cuyo rostro está rayado con tinta."
 
-    tono "¿Quién eres tú...?"
+    toño "¿Quién eres tú...?"
 
-    chela "Tono, me estás asustando. ¿De dónde sacaste esa plata que dejaste en la mesa?"
+    chela "Toño, me estás asustando. ¿De dónde sacaste esa plata que dejaste en la mesa?"
 
-    tono "Es un trabajo nuevo. De las noches."
+    toño "Es un trabajo nuevo. De las noches."
 
     chela "No te creo nada."
 
@@ -27,16 +35,16 @@ label capitulo_02:
         "¿Qué le dices a Chela?"
 
         "Mentirle del todo":
-            tono "Es un trabajo en un taller de noche. Nada raro."
+            toño "Es un trabajo en un taller de noche. Nada raro."
             $ confianza_chela -= 2
             chela "Mentiroso. Te conozco."
 
         "Contarle una verdad parcial":
-            tono "Estoy pagando una deuda del abuelo. No quiero que te preocupes."
+            toño "Estoy pagando una deuda del abuelo. No quiero que te preocupes."
             $ confianza_chela += 1
             chela "¿Una deuda? ¿De cuánto estamos hablando?"
 
-            tono "No es asunto tuyo. Todavía."
+            toño "No es asunto tuyo. Todavía."
 
     # --- ESCENA 2.2 — Segunda noche, mesa de Póker ---
     scene black with dissolve
@@ -48,15 +56,15 @@ label capitulo_02:
 
     renata "Reyes. Qué casualidad que el nieto del viejo termine sentado donde yo lo dejé."
 
-    tono "Tú fuiste."
+    toño "Tú fuiste."
 
     renata "Yo solo cobro. Él decidió no pagar. Las cuentas, las decide la gente con sus actos, no yo."
 
     mauro "Aquí se juega, no se pelea. Eso es en la calle."
 
     # --- ESCENA 2.3 — Partida de Póker ---
-    scene black
-    narrador "Tono cambia plata por fichas y se sienta en la mesa."
+    scene fondo
+    narrador "Toño cambia plata por fichas y se sienta en la mesa."
 
     call menu_cambiar_fichas
 
@@ -90,11 +98,11 @@ label capitulo_02:
         renata "Igual que él. Sabe perder, eso hay que reconocerlo."
 
     # --- ESCENA 2.4 — Tras la partida ---
-    scene black with dissolve
+    scene fondo with dissolve
 
     mauro "Tu abuelo no perdió esos ochenta mil jugando, Reyes. O no solo jugando. Hubo un socio. Alguien que se fue con la mitad de un negocio y dejó a Fausto con toda la deuda encima."
 
-    tono "¿Quién?"
+    toño "¿Quién?"
 
     mauro "Eso pregúntaselo a Vera. Yo ya hablé más de la cuenta."
 

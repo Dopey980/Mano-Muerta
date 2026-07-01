@@ -2,7 +2,7 @@
 # LA ÚLTIMA MANO — Definiciones, personajes y variables globales
 # =============================================================================
 
-define tono = Character("Tono", color="#c8a96e")
+define toño = Character("Toño", color="#c8a96e")
 define chela = Character("Chela", color="#8ecae6")
 define mauro = Character("Mauro", color="#a8dadc")
 define vera = Character("Vera", color="#e63946")

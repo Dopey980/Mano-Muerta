@@ -10,13 +10,13 @@ label start:
 
     scene black with dissolve
 
-    narrador "Antonio \"Tono\" Reyes, 27 años, mecánico de coches."
+    narrador "Antonio \"Toño\" Reyes, 27 años, mecánico de coches."
 
     narrador "Una llamada le cambia la vida: su abuelo, Don Fausto Reyes, ha muerto. No de viejo. De una paliza."
 
     narrador "La herencia no es una casa ni un negocio. Es una deuda de ochenta mil dólares con \"El Tahúr\", un casino clandestino que controla media ciudad."
 
-    narrador "Tono tiene dos caminos: huir, o jugarse la deuda mano a mano, noche tras noche."
+    narrador "Toño tiene dos caminos: huir, o jugarse la deuda mano a mano, noche tras noche."
 
     narrador "Elige la segunda."
 

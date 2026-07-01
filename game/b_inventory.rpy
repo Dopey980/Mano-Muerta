@@ -143,11 +143,11 @@ label entrar_casino:
     return
 
 label salir_casino:
-  $ reduccion = aplicar_fichas_a_deuda()
-  $ en_casino = False
-  if reduccion > 0:
-      tono "Las fichas de esta noche redujeron la deuda en [formato_dinero(reduccion)]."
-  return
+    $ reduccion = aplicar_fichas_a_deuda()
+    $ en_casino = False
+    if reduccion > 0:
+        toño "Las fichas de esta noche redujeron la deuda en [formato_dinero(reduccion)]."
+    return
 
 label mostrar_resumen_capitulo(numero, titulo):
     call screen resumen_capitulo(numero, titulo)
@@ -162,21 +162,21 @@ label menu_cambiar_fichas:
                 $ apuesta_actual = 200
                 mauro "Doscientas fichas. Juega con cabeza, Reyes."
             else:
-                tono "No tengo suficiente plata."
+                toño "No tengo suficiente plata."
 
         "Moderado — $500":
             if cambiar_plata_a_fichas(500):
                 $ apuesta_actual = 500
                 mauro "Quinientas. Veo que no vienes a mirar."
             else:
-                tono "No tengo suficiente plata."
+                toño "No tengo suficiente plata."
 
         "Mucho — $1.000 (arriesgado)":
             if cambiar_plata_a_fichas(1000):
                 $ apuesta_actual = 1000
                 mauro "Mil fichas de golpe. Tu abuelo también empezaba así."
             else:
-                tono "No tengo suficiente plata."
+                toño "No tengo suficiente plata."
 
         "Todo lo que tengo":
             if plata > 0:
@@ -184,7 +184,7 @@ label menu_cambiar_fichas:
                 $ cambiar_plata_a_fichas(plata)
                 mauro "Todo o nada desde el principio. Me gusta o me asusta, no sé cuál."
             else:
-                tono "No me queda nada."
+                toño "No me queda nada."
     return
 
 label menu_prestamo_mauro:
@@ -201,5 +201,5 @@ label menu_prestamo_mauro:
             mauro "Piénsalo bien la próxima vez."
 
         "Rechazar":
-            tono "No. Esto ya es suficiente."
+            toño "No. Esto ya es suficiente."
     return
